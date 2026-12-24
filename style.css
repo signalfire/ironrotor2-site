@@ -103,7 +103,9 @@ h2.title { font-size: clamp(32px, 4.6vw, 50px); text-transform: uppercase; color
 .hero p.lede { margin: 0 0 24px; color: #dfe4ec; }
 .hero .ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 .hero .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
-.soon { flex-basis: 100%; color: var(--amber-hi); font: 800 clamp(20px, 5.4vw, 24px) var(--display); letter-spacing: .02em; }
+/* Apple's official App Store badge */
+.store-badge { display: inline-block; line-height: 0; border-radius: 10px; }
+.store-badge img { height: 56px; width: auto; display: block; }
 .chip { font: 700 12px var(--display); letter-spacing: .1em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; background: rgba(12,18,28,.8); border: 1px solid var(--line); color: var(--muted); }
 
 /* Landscape phone frame around screenshots */
